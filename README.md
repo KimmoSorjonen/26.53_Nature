@@ -2,4 +2,4 @@
 
 Analytic script, including the used correlation matrix, for the following project:
 
-Sorjonen, K., Melin, B., & Melin, M. Questionable longitudinal associations between nature connectedness and creative personality among preschool children: A reassessment of Zheng et al. (2027)
+Sorjonen, K., Melin, B., & Melin, M. Reconsidering longitudinal links between nature connectedness and creative personality in preschoolers: A robustness assessment of Zheng et al. (2027)
